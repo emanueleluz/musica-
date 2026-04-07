@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Mundo Musical</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <header>
+    <h1>🎵 Meu Mundo Musical</h1>
+    <p>Descubra suas músicas favoritas</p>
+  </header>
+
+  <main>
+
+    <!-- PLAYER -->
+    <div class="card">
+      <h2>Player</h2>
+      <audio id="audio" controls>
+        <source src="musica.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+
+    <!-- LISTA -->
+    <div class="card">
+      <h2>Músicas</h2>
+
+      <button onclick="tocar('musica.mp3')">Música 1</button>
+      <button onclick="tocar('musica2.mp3')">Música 2</button>
+      <button onclick="tocar('musica3.mp3')">Música 3</button>
+
+    </div>
+
+  </main>
+
+<script src="app.js"></script>
+</body>
+</html>
